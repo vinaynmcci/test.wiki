@@ -10,7 +10,6 @@ Development environment
 * libusb - 1.0.22b9
 * libusb1 - 1.8
 * pyinstaller - 3.6  
-* hidapi - 0.10.1  - Only for Mac OS
 
 ```shell
 sudo apt-get update
