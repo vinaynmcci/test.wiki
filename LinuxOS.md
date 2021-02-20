@@ -21,7 +21,6 @@ sudo pip3 install pyusb
 sudo pip3 install libusb
 sudo pip3 install libusb1
 sudo pip3 install pyinstaller
-brew install hidapi - Only for Mac OS
 ```
 
 Note:
