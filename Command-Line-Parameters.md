@@ -2,6 +2,7 @@ These parameters are added to the command line when launching Cricket User Inter
 
 ###  Installation Supported Packages for Cricket
 * Feature: [WindowsOS](WindowsOS)
+* Feature: [Linux OS](Linux OS)
 
 
 
