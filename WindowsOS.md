@@ -8,7 +8,7 @@
 * libusb1 - 1.8
 * pyinstaller - 3.6
 
-## Download [Python3.7.6](https://www.python.org/downloads/release/python-376/) and install
+#  Download [Python3.7.6](https://www.python.org/downloads/release/python-376/) and install
 ```shell
 pip install wxpython==4.0.7.post2
 pip install pyserial
