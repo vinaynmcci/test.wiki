@@ -8,7 +8,7 @@ These parameters are added to the command line when launching Cricket User Inter
 
 ### Development Builds
 Run the below command for Cricket UI
-Command: [Run](Run)
+* Command: [Run](Run)
 
 ### Developer resources
 * [Versioning guidelines](Versioning)
