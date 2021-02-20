@@ -3,6 +3,6 @@ With the new update, notification, features, CricketUI will check GitHub at ever
 ## Stable releasing
 ```shell
    Application Name = "Cricket"
-   tag = "V2.2.0"
+   tag = "V2.0.0"
 ```
 This shows the application name, version and the tag Stable. This is already done, and nothing new needs to happen. However, after a stable release is made, increment `version` by one and `tag = "git"` to signify development of the next version. This is very important, otherwise things may break in the updater logic.
