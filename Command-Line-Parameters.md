@@ -4,6 +4,7 @@ These parameters are added to the command line when launching Cricket User Inter
 * Feature: [WindowsOS](WindowsOS)
 * Feature: [LinuxOS](LinuxOS)
 * feature: [MacOS](MacOS)
+* feature: [RaspberyyPIOS](RaspberryPIOS)
 
 
 
