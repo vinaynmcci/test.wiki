@@ -6,6 +6,10 @@ These parameters are added to the command line when launching Cricket User Inter
 * feature: [MacOS](MacOS)
 * feature: [RaspberyyPIOS](RaspberryPIOS)
 
+### Development Builds
+Run the below command for Cricket UI
+Command: [Run](Run)
+
 ### Developer resources
 * [Versioning guidelines](Versioning)
 
