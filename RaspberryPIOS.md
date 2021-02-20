@@ -1,7 +1,7 @@
 Development environment
 
-* Linux OS - Ubuntu 20.04 64 bit
-* Python - 3.8.2
+* RespberryPI OS aarch64 - Ubuntu 18.04 64 bit
+* Python - 3.6
 * Mac OS - High Sierra 10.13.6 64 bit
 * Python - 3.7.0
 * wxpython - 4.0.7.post2
@@ -15,7 +15,9 @@ Development environment
 sudo apt-get update
 sudo apt-get install python3
 sudo apt-get install python3-pip
-sudo pip3 install wxpython==4.0.7.post2
+sudo add-apt-repository ppa:swt-techie/wxpython4
+sudo apt-get update
+sudo apt-get install python3-wxgtk4.0
 sudo pip3 install pyserial
 sudo pip3 install pyusb
 sudo pip3 install libusb
