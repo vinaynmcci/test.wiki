@@ -1,18 +1,30 @@
-## On Linux
-* OS - Windows 10 64 bit
-* Python - 3.7.6
+Development environment
+
+* Linux OS - Ubuntu 20.04 64 bit
+* Python - 3.8.2
+* Mac OS - High Sierra 10.13.6 64 bit
+* Python - 3.7.0
 * wxpython - 4.0.7.post2
 * pyserial - 3.4
 * pyusb - 1.0.2
 * libusb - 1.0.22b9
 * libusb1 - 1.8
-* pyinstaller - 3.6
+* pyinstaller - 3.6  
+* hidapi - 0.10.1  - Only for Mac OS
 
-### Download [Python3.7.6](https://www.python.org/downloads/release/python-376/) and install
 ```shell
-pip install wxpython==4.0.7.post2
-pip install pyserial
-pip install pyusb
-pip install libusb
-pip install pyinstaller
+sudo apt-get update
+sudo apt-get install python3
+sudo apt-get install python3-pip
+sudo pip3 install wxpython==4.0.7.post2
+sudo pip3 install pyserial
+sudo pip3 install pyusb
+sudo pip3 install libusb
+sudo pip3 install libusb1
+sudo pip3 install pyinstaller
+brew install hidapi - Only for Mac OS
 ```
+
+Note:
+* If the installation of wxpython is not success, perform `sudo apt-get install build-essential libgtk-3-dev`
+* Some times the installation of wxpython takes longer time (>30 minutes).
