@@ -4,7 +4,7 @@
 # GUI Preview
 This feature debuted in Cricket v2.0.0 and is set as a default option.
 
-![racks](![Cricket](https://gitlab-x.mcci.com/Seenivasan/cricket/-/raw/master/assets/CricketUI.png))
+![Cricket](https://gitlab-x.mcci.com/Seenivasan/cricket/-/raw/master/assets/CricketUI.png))
 
 
 
