@@ -2,9 +2,8 @@ Development environment
 
 * RespberryPI OS aarch64 - Ubuntu 18.04 64 bit
 * Python - 3.6
-* Mac OS - High Sierra 10.13.6 64 bit
 * Python - 3.7.0
-* wxpython - 4.0.7.post2
+* wxgtk - 4.0
 * pyserial - 3.4
 * pyusb - 1.0.2
 * libusb - 1.0.22b9
