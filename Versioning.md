@@ -1,5 +1,7 @@
 With the new update, notification, features, CricketUI will check GitHub at every startup and compare the current version to the latest release tag. We must be very strict with how we handle versioning and releases. These are my thoughts and partly documentation to how the notifications work.
 
 ## Stable releasing
+```shell
    Application = "Cricket"
    tag = "V2.2.0"
+```
