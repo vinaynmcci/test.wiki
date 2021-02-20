@@ -2,6 +2,6 @@ With the new update, notification, features, CricketUI will check GitHub at ever
 
 ## Stable releasing
 ```shell
-   Application = "Cricket"
+   Application Name = "Cricket"
    tag = "V2.2.0"
 ```
