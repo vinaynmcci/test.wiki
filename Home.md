@@ -4,8 +4,5 @@
 # GUI Preview
 This feature debuted in Cricket v2.2.0 and is set as a default option.
 
-![Cricket](assets/CricketUI.png)
-
-
 
 
