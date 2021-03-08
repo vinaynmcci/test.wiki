@@ -1,4 +1,4 @@
-These parameters are added to the command line when launching Cricket User Interface. You can do this by creating a shortcut to the executable, or by launching the executable via command line and passing in the appropriate parameters.
+launching CricketUI User Interface or executable file via command line
 
 ### Installation Supported Packages for Cricket
 * Feature: [WindowsOS](WindowsOS)
